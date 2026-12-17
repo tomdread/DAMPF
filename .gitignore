@@ -4,3 +4,4 @@ tests/demo
 build/
 build-render/
 *.pkg
+wasm/target/
